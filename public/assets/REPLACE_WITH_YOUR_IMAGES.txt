@@ -1,0 +1,17 @@
+Replace/add your own images using these suggested names:
+brand-logo.png
+loader.gif
+preloader.gif
+restaurant-hero.webp
+category-biryani.webp
+category-starters.webp
+category-beverages.webp
+dish-chicken-biryani.webp
+dish-paneer-tikka.webp
+dish-masala-dosa.webp
+accessory-extra-plate.webp
+accessory-spoon.webp
+accessory-bowl.webp
+accessory-tissue.webp
+
+Use public/assets/<filename> as frontend static paths. Uploaded menu/category/accessory images should instead be sent through the authenticated R2 upload endpoint; save the returned public URL in SQL Server.
